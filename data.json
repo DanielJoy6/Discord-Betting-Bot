@@ -1,0 +1,15 @@
+{
+    "balances": {
+        "212667136730988545": 10
+    },
+    "bets": [
+        {
+            "title": "I eat a cookie",
+            "creator": 212667136730988545,
+            "yesPrice": 90,
+            "playersFor": [],
+            "playersAgainst": [],
+            "pot": 90
+        }
+    ]
+}
